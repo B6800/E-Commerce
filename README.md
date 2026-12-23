@@ -1,8 +1,17 @@
 # E-Commerce Platform
 
+## Problem and my contribution
+
+This solo project gives shoppers one interface for finding products, managing a cart and leaving reviews. I developed the responsive React/TypeScript storefront, reusable components, authentication, and product and inventory data integration using Supabase. I used modular interface design, ESLint and Git to maintain the codebase.
+
+## Evidence and limits
+
+The source and linked demo support reviewing catalogue, account, cart and review functionality. Automated test coverage, successful payment transactions, user numbers and performance results are not established here. Payment processing, checkout and administrator workflows remain future work in the current repository documentation; the CV's administrator-interface wording is not treated as independently verified functionality.
+
+
 A responsive e-commerce application built with React, TypeScript, and Supabase. It provides a complete browsing and account experience: visitors can discover products, filter the catalogue, view product details, create an account, manage a persistent cart, and leave reviews.
 
-[Live demo](https://e-com.bakwowi.dev/) · [Portfolio](https://portfolio1-rouge-nine.vercel.app) · [Report an issue](https://github.com/B6800/E-Commerce/issues)
+[Live demo](https://e-com.bakwowi.dev/) · [Portfolio](https://bakwowi.dev/) · [Report an issue](https://github.com/B6800/E-Commerce/issues)
 
 ## Highlights
 
